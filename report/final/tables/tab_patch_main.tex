@@ -1,0 +1,26 @@
+\begin{tabular}{llccccc}
+\toprule
+Patch density & Method & Accuracy & Wrong-match & Diverged (\%) & RMSE$_2$ (m) & ms/step$^\ddagger$ \\
+\midrule
+0.25 (imp.\ 0.03) & Oracle & -- & -- & 0 & 0.76$\pm$0.15 & -- \\
+ & NN & 0.96$\pm$0.01 & 0.02$\pm$0.01 & \textbf{7} & 1.22$\pm$0.43 & 0.3 \\
+ & GNN & 0.96$\pm$0.01 & 0.02$\pm$0.01 & 10 & 1.28$\pm$0.48 & 0.3 \\
+ & JCBB & \textbf{0.97$\pm$0.01} & \textbf{0.01$\pm$0.01} & 7 & \textbf{1.13$\pm$0.42} & 0.6 \\
+ & MHT$^\dagger$ & 0.96$\pm$0.02 & 0.03$\pm$0.02 & 7 & 1.29$\pm$0.45 & 5.2 \\
+ & JCBB-WS (ablation) & 0.97$\pm$0.01 & 0.01$\pm$0.01 & 7 & 1.13$\pm$0.42 & -- \\
+\midrule
+1 (imp.\ 0.16) & Oracle & -- & -- & 0 & 0.83$\pm$0.18 & -- \\
+ & NN & 0.87$\pm$0.03 & \textbf{0.07$\pm$0.02} & 7 & 1.21$\pm$0.43 & 0.4 \\
+ & GNN & 0.88$\pm$0.02 & 0.08$\pm$0.02 & 7 & 1.20$\pm$0.42 & 0.3 \\
+ & JCBB & 0.88$\pm$0.03 & 0.08$\pm$0.02 & \textbf{3} & 1.18$\pm$0.38 & 5.5 \\
+ & MHT$^\dagger$ & \textbf{0.91$\pm$0.03} & 0.08$\pm$0.02 & 3 & \textbf{1.16$\pm$0.36} & 8.7 \\
+ & JCBB-WS (ablation) & 0.88$\pm$0.03 & 0.08$\pm$0.02 & 3 & 1.18$\pm$0.38 & -- \\
+\midrule
+4 (imp.\ 0.58) & Oracle & -- & -- & 3 & 0.96$\pm$0.33 & -- \\
+ & NN & 0.54$\pm$0.03 & \textbf{0.25$\pm$0.02} & \textbf{0} & 1.24$\pm$0.32 & 0.6 \\
+ & GNN & 0.57$\pm$0.03 & 0.29$\pm$0.02 & 0 & \textbf{1.14$\pm$0.27} & 0.8 \\
+ & JCBB & 0.52$\pm$0.03 & 0.31$\pm$0.02 & 3 & 1.31$\pm$0.37 & 24.3 \\
+ & MHT$^\dagger$ & \textbf{0.65$\pm$0.03} & 0.34$\pm$0.03 & 7 & 1.42$\pm$0.43 & 32.4 \\
+ & JCBB-WS (ablation) & 0.58$\pm$0.03 & 0.29$\pm$0.02 & 0 & 1.12$\pm$0.28 & -- \\
+\bottomrule
+\end{tabular}
