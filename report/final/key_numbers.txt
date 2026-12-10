@@ -1,0 +1,17 @@
+seeds: patch 30 (MHT 30); clutter 30 (MHT 30); drift 30 (MHT 30); uniform 20 (no MHT)
+oracle impostor rate per patch density: 0.25:0.03, 0.5:0.08, 1:0.16, 2:0.36, 3:0.49, 4:0.58
+patch accuracy Oracle: 1.000 1.000 1.000 1.000 1.000 1.000
+patch accuracy NN    : 0.962 0.928 0.868 0.718 0.627 0.537
+patch accuracy GNN   : 0.965 0.938 0.882 0.747 0.664 0.572
+patch accuracy JCBB  : 0.972 0.942 0.880 0.736 0.622 0.522
+patch accuracy MHT   : 0.964 0.953 0.907 0.810 0.718 0.650
+patch paired NN-GNN       accuracy              : -0.002* -0.010* -0.014* -0.029* -0.037* -0.035*   (6/6 CIs exclude 0)
+patch paired NN-GNN       lap-2 RMSE (censored) : -0.064  +0.010  +0.006  -0.032  -0.017  +0.096    (0/6 CIs exclude 0)
+patch paired JCBB-GNN     accuracy              : +0.007  +0.003  -0.001  -0.011  -0.042* -0.049*   (2/6 CIs exclude 0)
+patch paired JCBB-GNN     lap-2 RMSE (censored) : -0.155  -0.128  -0.017  -0.040  +0.241  +0.165    (0/6 CIs exclude 0)
+patch paired JCBB-WS-GNN  accuracy              : +0.007  +0.003  -0.001  +0.010  +0.006  +0.008    (0/6 CIs exclude 0)
+patch paired JCBB-WS-GNN  lap-2 RMSE (censored) : -0.156  -0.131* -0.015  +0.025  -0.020  -0.020    (1/6 CIs exclude 0)
+patch paired MHT-GNN      accuracy              : -0.000  +0.015* +0.026* +0.063* +0.054* +0.078*   (5/6 CIs exclude 0)
+patch paired MHT-GNN      lap-2 RMSE (censored) : +0.010  -0.115  -0.035  +0.010  +0.165  +0.272    (0/6 CIs exclude 0)
+clutter divergence (NN/GNN/JCBB/MHT per false-alarm rate): 0: 7/7/3/3 | 0.1: 33/37/40/27 | 0.3: 33/33/33/37 | 0.6: 50/57/50/50
+single-thread runtime ms/step (density 0.25 / 1 / 4): NN 0.3 / 0.4 / 0.6; GNN 0.3 / 0.3 / 0.8; JCBB 0.6 / 5.5 / 24.3; MHT 5.2 / 8.7 / 32.4
