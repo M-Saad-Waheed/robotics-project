@@ -1,0 +1,6 @@
+JCBB node budget, patch density 4, 10 paired seeds
+method        accuracy   wrong  lap2 RMSE  diverged  ms/step
+GNN              0.594   0.275       0.71         0      1.9
+JCBB(300)        0.560   0.292       0.70         0     54.8
+JCBB(1000)       0.582   0.283       0.67         0    217.0
+JCBB(3000)       0.579   0.287       0.74         0    536.6
